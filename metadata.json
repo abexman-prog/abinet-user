@@ -1,0 +1,6 @@
+{
+  "name": "Abigram",
+  "description": "Social feed, vertical Shorts, direct messages, customizable themes, app password lock, and creator contact info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

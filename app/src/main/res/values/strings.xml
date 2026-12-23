@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Abigram</string>
+    <string name="brand_name">Abigram</string>
+    <string name="brand_tagline">Social Feed, Shorts &amp; Messages</string>
+
+    <!-- Contact -->
+    <string name="contact_name">Abinet Adisu</string>
+    <string name="contact_username">@abinet0998</string>
+    <string name="contact_telegram_handle">@abex0998</string>
+    <string name="contact_telegram_url">https://t.me/abex0998</string>
+    <string name="contact_phone_display">+251998520701</string>
+    <string name="contact_phone_uri">tel:+251998520701</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_shorts">Shorts</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Auth & Lock -->
+    <string name="auth_create_account">Create account</string>
+    <string name="auth_log_in">Log in</string>
+    <string name="auth_google_button">Continue with Google</string>
+    <string name="auth_email_label">Email address</string>
+    <string name="auth_display_name_label">Display name</string>
+    <string name="auth_password_optional_label">App Password (optional, min 4 chars)</string>
+    <string name="auth_password_label">App Password</string>
+    <string name="auth_disclaimer">Local prototype: your account, posts, messages, and app password stay on this device only. No remote server is connected.</string>
+    <string name="lock_title">App locked</string>
+    <string name="lock_subtitle">Enter your App Password to continue</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_switch_account">Log out &amp; switch account</string>
+    <string name="lock_error_wrong">Incorrect password. Try again.</string>
+
+    <!-- Feed & Shorts -->
+    <string name="feed_filter_all">All</string>
+    <string name="feed_watch_shorts">Watch Shorts</string>
+    <string name="feed_empty_title">No posts match this tag</string>
+    <string name="feed_empty_subtitle">Try selecting All or create a new post.</string>
+    <string name="shorts_new_button">New short</string>
+    <string name="shorts_up_next">Up next</string>
+    <string name="shorts_follow">Follow</string>
+    <string name="shorts_following">Following</string>
+    <string name="shorts_paused">Paused</string>
+
+    <!-- Messages -->
+    <string name="messages_warning_banner">Local prototype — messages stay on this device. Use Telegram or Phone below to reach Abinet directly.</string>
+    <string name="messages_direct_contact">Direct contact</string>
+    <string name="messages_placeholder">Write a message...</string>
+    <string name="messages_send">Send</string>
+    <string name="messages_auto_reply">Got your message! Reach Abinet anytime via Telegram @abex0998 or +251998520701 (in Settings → About &amp; Contact).</string>
+
+    <!-- Profile -->
+    <string name="profile_edit">Edit profile</string>
+    <string name="profile_posts">Posts</string>
+    <string name="profile_shorts">Shorts</string>
+    <string name="profile_saved">Saved</string>
+    <string name="profile_favorites">Favorites</string>
+    <string name="profile_empty_section">Nothing here yet</string>
+
+    <!-- Settings -->
+    <string name="settings_theme">Theme</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_device">Device</string>
+    <string name="settings_privacy">Privacy &amp; Security</string>
+    <string name="settings_about">About &amp; Contact</string>
+    <string name="settings_lock_now">Lock app now</string>
+    <string name="settings_log_out">Log out</string>
+    <string name="settings_reset_all">Reset all app data</string>
+    <string name="settings_test_alert">Test alert</string>
+    <string name="settings_version">v1.0</string>
+    <string name="settings_about_description">Abigram. brings your photo feed, vertical Shorts, direct messages, custom themes, notification preferences, and local App Password lock into one calm, responsive app.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_open_menu">Open menu</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_like">Like</string>
+    <string name="cd_comment">Comments</string>
+    <string name="cd_save">Save</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_previous_short">Previous short</string>
+    <string name="cd_next_short">Next short</string>
+    <string name="cd_copy">Copy</string>
+    <string name="cd_open_link">Open link</string>
+</resources>
